@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|c:\\users\\mena\\desktop\\frontend-auth\\frontauth.webapp\\frontauth.webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|solutionrelative:frontauth.webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|c:\\users\\mena\\desktop\\frontend-auth\\frontauth.webapp\\frontauth.webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|solutionrelative:frontauth.webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|c:\\users\\mena\\desktop\\frontend-auth\\frontauth.webapp\\frontauth.webapp\\views\\shared\\components\\userinfo\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|solutionrelative:frontauth.webapp\\views\\shared\\components\\userinfo\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|c:\\users\\mena\\desktop\\frontend-auth\\frontauth.webapp\\frontauth.webapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|solutionrelative:frontauth.webapp\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|c:\\users\\mena\\desktop\\frontend-auth\\frontauth.webapp\\frontauth.webapp\\views\\viewcomponents\\userinfoviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E85F2E1-5CB9-4738-880A-4F17C3806055}|FrontAuth.WebApp\\FrontAuth.WebApp.csproj|solutionrelative:frontauth.webapp\\views\\viewcomponents\\userinfoviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "FrontAuth.WebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Program.cs",
+              "RelativeToolTip": "FrontAuth.WebApp\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T02:49:08.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FrontAuth.WebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FrontAuth.WebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T12:10:43.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "FrontAuth.WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "FrontAuth.WebApp\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T12:10:42.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\Components\\UserInfo\\Default.cshtml",
+              "RelativeDocumentMoniker": "FrontAuth.WebApp\\Views\\Shared\\Components\\UserInfo\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\Shared\\Components\\UserInfo\\Default.cshtml",
+              "RelativeToolTip": "FrontAuth.WebApp\\Views\\Shared\\Components\\UserInfo\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T12:07:43.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserInfoViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\ViewComponents\\UserInfoViewComponent.cs",
+              "RelativeDocumentMoniker": "FrontAuth.WebApp\\Views\\ViewComponents\\UserInfoViewComponent.cs",
+              "ToolTip": "C:\\Users\\Mena\\Desktop\\Frontend-Auth\\FrontAuth.WebApp\\FrontAuth.WebApp\\Views\\ViewComponents\\UserInfoViewComponent.cs",
+              "RelativeToolTip": "FrontAuth.WebApp\\Views\\ViewComponents\\UserInfoViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T12:05:14.879Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
